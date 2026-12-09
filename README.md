@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0752-open-the-lock](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0752-open-the-lock) |
 | [0835-image-overlap](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0860-lemonade-change) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0678-valid-parenthesis-string) |
+| [0746-min-cost-climbing-stairs](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0931-minimum-falling-path-sum) |
