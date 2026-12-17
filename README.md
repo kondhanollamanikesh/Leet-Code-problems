@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1260-shift-2d-grid) |
+| [1266-minimum-time-visiting-all-points](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1266-minimum-time-visiting-all-points) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1201-ugly-number-iii) |
+| [1266-minimum-time-visiting-all-points](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1266-minimum-time-visiting-all-points) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1406-stone-game-iii](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1406-stone-game-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -1004,6 +1006,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0836-rectangle-overlap) |
+| [1266-minimum-time-visiting-all-points](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/1266-minimum-time-visiting-all-points) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
