@@ -393,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0486-predict-the-winner) |
@@ -1123,4 +1124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0084-largest-rectangle-in-histogram) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kondhanollamanikesh/Leet-Code-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
